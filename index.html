@@ -1,0 +1,446 @@
+/* Pengaturan Dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Kontainer Utama untuk Rata Tengah */
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Halaman Selamat Datang (index.html) */
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    background: #eef2f3;
+}
+
+.logo-3d {
+    font-size: 100px; /* Ukuran Logo Placeholder */
+    margin-bottom: 20px;
+    /* Ganti '🦅' dengan tag <img> Anda */
+}
+
+.welcome-container h1 {
+    font-size: 3.5rem;
+    margin: 0;
+}
+
+.welcome-container h2 {
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.tombol-masuk {
+    background-color: #FF0060; /* Warna Tombol Sesuai Permintaan */
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tombol-masuk:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(255, 0, 96, 0.4);
+}
+
+/* Halaman Menu (menu.html) */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.menu-item {
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menu-logo {
+    font-size: 50px; /* Ukuran Logo Menu */
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* Warna Kotak Menu Sesuai Permintaan */
+.menu-uud {
+    background-color: #0079FF;
+    color: white;
+}
+
+.menu-pancasila {
+    background-color: #F6FA70;
+    color: #333;
+}
+
+.menu-sejarah {
+    background-color: #0079FF;
+    color: white;
+}
+
+.menu-kuis {
+    background-color: #F6FA70;
+    color: #333;
+}
+
+/* Halaman Konten (uud, pancasila, sejarah, kuis) */
+.content-page {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.content-page h2 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Format Materi (Pembukaan UUD) */
+.materi-uud p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Format Materi (Pancasila) */
+.materi-pancasila .sila {
+    margin-bottom: 25px;
+}
+
+.materi-pancasila h3 {
+    font-size: 1.3rem;
+    color: #0056b3;
+}
+
+/* Format Materi (Sejarah) */
+.materi-sejarah .periode {
+    margin-bottom: 25px;
+}
+
+.materi-sejarah h3 {
+    font-size: 1.3rem;
+    color: #0056b3;
+}
+.materi-sejarah ul {
+    margin-left: 20px;
+    list-style-type: disc;
+}
+
+/* Tombol Kembali */
+.tombol-kembali {
+    display: inline-block;
+    margin-top: 30px;
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.tombol-kembali:hover {
+    background-color: #5a6268;
+}
+
+/* Tombol Kuis */
+.tombol-kuis {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.tombol-kuis:hover {
+    background-color: #218838;
+    transform: scale(1.03);
+}
+
+/* Desain Responsif untuk HP */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: 1fr; /* 1 kolom di HP */
+    }
+
+    .welcome-container h1 {
+        font-size: 2.5rem;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .content-page {
+        padding: 20px;
+    }
+}
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANCASILA - Selamat Datang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="logo-3d">🦅</div>
+        <h1>PANCASILA</h1>
+        <h2>desain by Andri Tri Cahyono</h2>
+        <a href="menu.html" class="tombol-masuk">Masuk</a>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Utama - PPKn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="text-align: center;">Menu Utama Pembelajaran</h1>
+
+        <div class="menu-grid">
+            <a href="uud.html" class="menu-item menu-uud">
+                <div class="menu-logo">📜</div>
+                <h3>Pembukaan UUD 1945</h3>
+            </a>
+
+            <a href="pancasila.html" class="menu-item menu-pancasila">
+                <div class="menu-logo">🌟</div>
+                <h3>Pancasila</h3>
+            </a>
+
+            <a href="sejarah.html" class="menu-item menu-sejarah">
+                <div class="menu-logo">🗺️</div>
+                <h3>Sejarah Perkembangan Indonesia</h3>
+            </a>
+
+            <a href="kuis.html" class="menu-item menu-kuis">
+                <div class="menu-logo">✏️</div>
+                <h3>Latihan Soal</h3>
+            </a>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="tombol-kembali">Kembali ke Halaman Utama</a>
+        </div>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Pembukaan UUD 1945</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content-page">
+            <h2>Pembukaan Undang-Undang Dasar 1945</h2>
+            
+            <div class="materi-uud">
+                <p>“Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa dan oleh sebab itu, maka penjajahan di atas dunia harus dihapuskan, karena tidak sesuai dengan perikemanusiaan dan perikeadilan.”</p>
+                
+                <p>“Dan perjuangan kemerdekaan Indonesia telah sampailah kepada saat yang berbahagia dengan terbentuknya Pemerintah Negara Indonesia yang merdeka, yang berkedaulatan rakyat, lahir dari rahim rakyat dan berdasarkan kepada: Ketuhanan Yang Maha Esa, kemanusiaan yang adil dan beradab, persatuan Indonesia, dan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, serta dengan mewujudkan suatu keadilan sosial bagi seluruh rakyat Indonesia.”</p>
+                
+                <p>“Atas berkat rahmat Allah Yang Maha Kuasa dan dengan didorongkan oleh keinginan luhur, supaya berkehidupan kebangsaan yang bebas, maka rakyat Indonesia menyatakan dengan ini kemerdekaannya.”</p>
+                
+                <p>“Kemudian daripada itu untuk membentuk suatu Pemerintah Negara Indonesia yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial, maka disusunlah Kemerdekaan Kebangsaan Indonesia itu dalam suatu Undang-Undang Dasar Negara Indonesia, yang terbentuk dalam suatu susunan Negara Republik Indonesia yang berkedaulatan rakyat dengan berdasar kepada: Ketuhanan Yang Maha Esa, Kemanusiaan yang adil dan beradab, Persatuan Indonesia, dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.”</p>
+            </div>
+
+            <a href="menu.html" class="tombol-kembali">Kembali ke Menu</a>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Pancasila</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content-page">
+            <h2>Sila-Sila Dalam Pancasila</h2>
+
+            <div class="materi-pancasila">
+                <div class="sila">
+                    <h3>1. Ketuhanan Yang Maha Esa</h3>
+                    <p><strong>Makna:</strong> Mengakui dan menghormati Tuhan sesuai agama masing-masing.</p>
+                    <p><strong>Dalam kehidupan:</strong> Menjalankan ibadah, toleransi antaragama, berperilaku jujur dan berakhlak baik.</p>
+                </div>
+
+                <div class="sila">
+                    <h3>2. Kemanusiaan yang Adil dan Beradab</h3>
+                    <p><strong>Makna:</strong> Menghargai hak asasi manusia, bersikap adil, menghormati orang lain.</p>
+                    <p><strong>Dalam kehidupan:</strong> Membantu sesama, menolak kekerasan, menjaga persaudaraan.</p>
+                </div>
+
+                <div class="sila">
+                    <h3>3. Persatuan Indonesia</h3>
+                    <p><strong>Makna:</strong> Menjaga persatuan dan kesatuan bangsa, mengutamakan kepentingan bangsa di atas kepentingan pribadi atau kelompok.</p>
+                    <p><strong>Dalam kehidupan:</strong> Menjaga kerukunan antarwarga, menolak perpecahan, cinta tanah air.</p>
+                </div>
+
+                <div class="sila">
+                    <h3>4. Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan</h3>
+                    <p><strong>Makna:</strong> Mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan.</p>
+                    <p><strong>Dalam kehidupan:</strong> Menghargai pendapat orang lain, ikut serta dalam proses demokrasi, mengutamakan kepentingan bersama.</p>
+                </div>
+
+                <div class="sila">
+                    <h3>5. Keadilan Sosial bagi Seluruh Rakyat Indonesia</h3>
+                    <p><strong>Makna:</strong> Membawa kesejahteraan bagi seluruh rakyat Indonesia tanpa diskriminasi.</p>
+                    <p><strong>Dalam kehidupan:</strong> Membantu yang kurang mampu, menegakkan hukum secara adil, menolak eksploitasi atau ketidakadilan.</p>
+                </div>
+            </div>
+
+            <a href="menu.html" class="tombol-kembali">Kembali ke Menu</a>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Sejarah Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content-page">
+            <h2>Perkembangan Sejarah Indonesia dari Zaman ke Zaman</h2>
+
+            <div class="materi-sejarah">
+                <div class="periode">
+                    <h3>1. Masa Prasejarah</h3>
+                    <p>Masa prasejarah merupakan periode awal kehidupan manusia di wilayah Indonesia, sebelum ditemukan catatan tertulis. Pada masa ini, manusia hidup secara nomaden, berburu, meramu, dan kemudian belajar bercocok tanam. Masyarakat mulai membuat alat-alat dari batu, tulang, dan kayu, serta membangun tempat tinggal sederhana. Penemuan arkeologis seperti kapak batu, dolmen, menhir, dan lukisan gua (misalnya di Leang-Leang, Sulawesi) menjadi bukti awal peradaban manusia Indonesia. Masa prasejarah dibagi menjadi beberapa periode: Paleolitikum, Mesolitikum, Neolitikum, dan Zaman Logam, masing-masing menunjukkan tingkat perkembangan alat dan kehidupan sosial yang berbeda.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>2. Masa Pengaruh Hindu-Buddha (sekitar abad ke-4 hingga ke-15)</h3>
+                    <p>Pada periode ini, pengaruh kebudayaan dan agama Hindu-Buddha masuk ke Indonesia melalui jalur perdagangan dengan India. Terbentuk kerajaan-kerajaan besar seperti Kutai, Tarumanegara, Sriwijaya, dan Majapahit. Sriwijaya terkenal sebagai kerajaan maritim yang menguasai perdagangan di Selat Malaka, sedangkan Majapahit menjadi kerajaan agraris dan maritim yang sangat berpengaruh di Nusantara. Periode ini ditandai dengan sistem kerajaan, pembagian sosial, serta pembangunan candi dan prasasti. Contohnya adalah Candi Borobudur, Candi Prambanan, dan kitab Negarakertagama. Budaya, seni, agama, dan sistem pemerintahan pada masa ini menjadi fondasi penting perkembangan sejarah Indonesia.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>3. Masa Pengaruh Islam (sekitar abad ke-15 hingga ke-17)</h3>
+                    <p>Mulai abad ke-15, Islam menyebar ke kepulauan Indonesia, terutama melalui perdagangan di pesisir Sumatera, Jawa, dan Sulawesi. Muncul kesultanan-kesultanan baru seperti Samudra Pasai, Demak, Banten, Aceh, dan Mataram Islam yang menggantikan sebagian kekuasaan kerajaan Hindu-Buddha. Islam memengaruhi kehidupan sosial, hukum, pendidikan, dan kebudayaan. Pesantren mulai berdiri sebagai pusat pendidikan, sementara perdagangan maritim terus berkembang. Penyebaran Islam juga mengubah pola pemerintahan kerajaan, menekankan nilai-nilai keadilan dan musyawarah dalam kepemimpinan.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>4. Masa Penjajahan dan Kolonialisme (sekitar abad ke-17 hingga 1945)</h3>
+                    <p>Pada periode ini, bangsa-bangsa Eropa seperti Portugis, Spanyol, Belanda, dan Inggris mulai datang ke Nusantara. Kedatangan Belanda melalui VOC (Vereenigde Oostindische Compagnie) menandai awal kolonialisme yang kemudian berkembang menjadi Hindia Belanda. Eksploitasi sumber daya alam dan monopoli perdagangan menjadi ciri utama masa ini. Terjadi perlawanan dari rakyat dan kerajaan lokal, misalnya Perang Diponegoro di Jawa Tengah dan perlawanan Sultan Hasanuddin di Makassar. Masa ini juga menjadi periode lahirnya kesadaran nasional, meskipun kehidupan rakyat masih sangat terbatas oleh kekuasaan kolonial.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>5. Masa Pergerakan Nasional (sekitar 1908-1945)</h3>
+                    <p>Periode pergerakan nasional ditandai dengan munculnya organisasi-organisasi modern seperti Budi Utomo (1908), Sarekat Islam, dan Indische Partij. Tujuan organisasi ini adalah meningkatkan kesadaran rakyat akan pentingnya persatuan, pendidikan, dan perjuangan menuju kemerdekaan. Puncak pergerakan terjadi pada Sumpah Pemuda 1928, yang mengikrarkan satu tanah air, satu bangsa, dan satu bahasa Indonesia, sebagai simbol persatuan. Tokoh-tokoh penting pada masa ini antara lain Ir. Soekarno, Moh. Hatta, Tan Malaka, dan Ki Hajar Dewantara.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>6. Masa Pendudukan Jepang (1942-1945)</h3>
+                    <p>Pada Perang Dunia II, Jepang menduduki Indonesia dan menggantikan kekuasaan Belanda. Pendudukan Jepang memicu munculnya pergerakan nasional yang lebih terstruktur. Meskipun rakyat dipaksa bekerja dan kondisi ekonomi memburuk, Jepang memberikan pelatihan militer dan organisasi pemuda, yang kemudian digunakan untuk mempersiapkan kemerdekaan Indonesia. Peristiwa penting pada masa ini termasuk Rengasdengklok (16 Agustus 1945) yang memaksa Soekarno-Hatta segera memproklamasikan kemerdekaan.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>7. Masa Mempertahankan Kemerdekaan (1945-1949)</h3>
+                    <p>Kemerdekaan Indonesia diproklamasikan pada 17 Agustus 1945 oleh Ir. Soekarno dan Moh. Hatta. Periode ini ditandai dengan perjuangan mempertahankan kemerdekaan dari agresi militer Belanda (Agresi Militer I & II). Diplomasi internasional dan pengakuan kedaulatan Indonesia menjadi fokus penting. Pada masa ini, Pancasila dan UUD 1945 ditegakkan sebagai dasar negara, dengan tujuan melindungi seluruh rakyat Indonesia dan memajukan kesejahteraan bangsa.</p>
+                </div>
+
+                <div class="periode">
+                    <h3>8. Era Orde Lama dan Orde Baru (1945-1998)</h3>
+                    <p>Setelah kemerdekaan, Indonesia mengalami beberapa periode pemerintahan:</p>
+                    <ul>
+                        <li><strong>Demokrasi Liberal (1950-1959):</strong> Kebebasan politik berkembang, tetapi sering terjadi instabilitas pemerintahan.</li>
+                        <li><strong>Demokrasi Terpimpin (1959-1966):</strong> Presiden Soekarno memusatkan kekuasaan, menekankan persatuan dan stabilitas politik.</li>
+                        <li><strong>Orde Baru (1966-1998):</strong> Di bawah Presiden Soeharto, pembangunan ekonomi berjalan pesat, tetapi kebebasan politik dibatasi. Stabilitas politik dan pembangunan ekonomi menjadi prioritas utama.</li>
+                    </ul>
+                </div>
+
+                <div class="periode">
+                    <h3>9. Era Reformasi (1998 – Sekarang)</h3>
+                    <p>Era Reformasi dimulai dengan jatuhnya rezim Orde Baru pada tahun 1998. Perubahan besar meliputi transisi menuju demokrasi yang lebih terbuka, pemilihan umum langsung, kebebasan pers, dan desentralisasi kekuasaan. Reformasi juga menekankan penghormatan terhadap hak asasi manusia, transparansi pemerintahan, dan pembangunan sosial-ekonomi yang berkeadilan. Era ini menegaskan kembali pentingnya demokrasi, persatuan bangsa, dan pemerataan kesejahteraan rakyat.</p>
+                </div>
+            </div>
+
+            <a href="menu.html" class="tombol-kembali">Kembali ke Menu</a>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Soal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content-page" style="text-align: center;">
+            <h2>Latihan Soal</h2>
+            <p>Klik tombol di bawah ini untuk memulai kuis. Kuis akan terbuka di tab browser baru.</p>
+            <br>
+            
+            <a href="https://wayground.com/embed/quiz/691960c0acc2ffe4a67c7352" 
+               target="_blank" 
+               class="tombol-kuis">
+               Mulai Kuis
+            </a>
+            
+            <br><br>
+            <a href="menu.html" class="tombol-kembali">Kembali ke Menu</a>
+        </div>
+    </div>
+</body>
+</html>
